@@ -1,0 +1,181 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Nexa Labs — Private Tech Company</title>
+    <meta name="description" content="Nexa Labs — building secure, private-first infrastructure and tooling for modern teams." />
+    <meta name="theme-color" content="#0f172a" />
+
+    <style>
+      :root{
+        --bg:#0b1020;
+        --card:#0f172a;
+        --muted:#9aa4b2;
+        --accent:#6ee7b7;
+        --accent-2:#60a5fa;
+        --glass: rgba(255,255,255,0.03);
+        --radius:14px;
+        --max-width:1100px;
+      }
+      *{box-sizing:border-box}
+      html,body{height:100%}
+      body{
+        margin:0;
+        font-family:Inter,system-ui,-apple-system,Segoe UI,Roboto,"Helvetica Neue",Arial;
+        background: radial-gradient(1000px 400px at 10% 10%, rgba(96,165,250,0.06), transparent),
+                    linear-gradient(180deg, var(--bg), #071022 60%);
+        color:#e6eef6;
+        -webkit-font-smoothing:antialiased;
+        -moz-osx-font-smoothing:grayscale;
+        line-height:1.45;
+      }
+      .container{max-width:var(--max-width);margin:0 auto;padding:32px}
+      header{display:flex;align-items:center;justify-content:space-between;padding:8px 0}
+      .brand{display:flex;align-items:center;gap:12px}
+      .logo{width:44px;height:44px;border-radius:10px;background:linear-gradient(135deg,var(--accent),var(--accent-2));display:flex;align-items:center;justify-content:center;font-weight:700;color:#04263a}
+      .brand h1{font-size:1.05rem;margin:0}
+      nav{display:flex;gap:18px;align-items:center}
+      a.btn{background:transparent;border:1px solid rgba(255,255,255,0.06);padding:8px 14px;border-radius:10px;color:var(--muted);text-decoration:none;font-weight:600}
+      a.cta{background:linear-gradient(90deg,var(--accent),var(--accent-2));color:#04263a;padding:10px 16px;border-radius:12px;text-decoration:none;font-weight:700}
+
+      /* Hero */
+      .hero{display:grid;grid-template-columns:1fr;gap:28px;align-items:center;padding:48px 0}
+      .hero-left{padding:20px}
+      .eyebrow{display:inline-block;background:var(--glass);color:var(--accent);padding:6px 10px;border-radius:999px;font-weight:700;font-size:0.8rem}
+      .headline{font-size:2.2rem;margin:16px 0 12px;color:white;line-height:1.05}
+      .sub{color:var(--muted);max-width:66ch}
+      .hero-actions{margin-top:18px;display:flex;gap:12px}
+
+      /* Cards */
+      .cards{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:32px}
+      .card{background:linear-gradient(180deg, rgba(255,255,255,0.02), rgba(255,255,255,0.01));border-radius:12px;padding:18px;border:1px solid rgba(255,255,255,0.03)}
+      .card h3{margin:0 0 8px}
+      .card p{margin:0;color:var(--muted);font-size:0.95rem}
+
+      /* About + Contact */
+      .split{display:grid;grid-template-columns:1fr 380px;gap:28px;margin-top:40px}
+      .contact{background:var(--card);padding:18px;border-radius:12px;border:1px solid rgba(255,255,255,0.03)}
+      label{display:block;font-size:0.85rem;margin-top:8px;color:var(--muted)}
+      input,textarea{width:100%;padding:10px;margin-top:8px;border-radius:10px;border:1px solid rgba(255,255,255,0.04);background:transparent;color:inherit}
+      button[type="submit"]{margin-top:12px;background:var(--accent);color:#04263a;padding:10px 14px;border-radius:10px;border:none;font-weight:700}
+
+      footer{margin:50px 0 16px;color:var(--muted);text-align:center;font-size:0.9rem}
+
+      /* Responsive */
+      @media (max-width:900px){
+        .cards{grid-template-columns:repeat(2,1fr)}
+        .split{grid-template-columns:1fr}
+      }
+      @media (max-width:560px){
+        .cards{grid-template-columns:1fr}
+        .headline{font-size:1.6rem}
+        .brand h1{font-size:0.95rem}
+        .logo{width:40px;height:40px}
+        nav{display:none}
+      }
+    </style>
+  </head>
+  <body>
+    <div class="container">
+      <header>
+        <div class="brand">
+          <div class="logo" aria-hidden>NL</div>
+          <div>
+            <h1>Nexa Labs</h1>
+            <div style="font-size:0.8rem;color:var(--muted);margin-top:3px">Private Tech Company</div>
+          </div>
+        </div>
+
+        <nav>
+          <a class="btn" href="#features">Features</a>
+          <a class="btn" href="#about">About</a>
+          <a class="cta" href="#contact">Get in touch</a>
+        </nav>
+      </header>
+
+      <main>
+        <section class="hero">
+          <div class="hero-left">
+            <span class="eyebrow">Private • Secure • Composable</span>
+            <h2 class="headline">Build private infrastructure quickly — without tradeoffs.</h2>
+            <p class="sub">Nexa Labs helps engineering teams ship secure, private-first tooling and infrastructure. Combine observability, secure data flows, and developer ergonomics in a single platform designed for production.</p>
+
+            <div class="hero-actions">
+              <a class="cta" href="#contact">Request a demo</a>
+              <a class="btn" href="#features">See features</a>
+            </div>
+
+            <div class="cards" style="margin-top:28px">
+              <div class="card">
+                <h3>Private by design</h3>
+                <p>End-to-end encryption and minimal data retention controls so your IP stays yours.</p>
+              </div>
+              <div class="card">
+                <h3>Integrations</h3>
+                <p>Connect to existing CI/CD, observability, and cloud providers with secure adapters.</p>
+              </div>
+              <div class="card">
+                <h3>Developer ergonomics</h3>
+                <p>Fast SDKs, local-first tooling, and instant previews keep developer velocity high.</p>
+              </div>
+            </div>
+          </div>
+
+        </section>
+
+        <section id="about" class="split" aria-labelledby="about-heading">
+          <div>
+            <h2 id="about-heading" style="margin:0 0 12px">Why teams choose Nexa Labs</h2>
+            <p style="color:var(--muted);max-width:60ch">We partner with security-conscious teams to reduce the friction of building internal developer platforms, observability, and private data pipelines. Our product focuses on auditable primitives, small trusted runtimes, and composable integrations.</p>
+
+            <div style="display:grid;grid-template-columns:repeat(2,1fr);gap:12px;margin-top:20px">
+              <div style="background:var(--glass);padding:14px;border-radius:10px">Audit-friendly controls</div>
+              <div style="background:var(--glass);padding:14px;border-radius:10px">Scalable runtimes</div>
+              <div style="background:var(--glass);padding:14px;border-radius:10px">SLA-backed ops</div>
+              <div style="background:var(--glass);padding:14px;border-radius:10px">Private deployments</div>
+            </div>
+          </div>
+
+          <aside class="contact" id="contact" aria-labelledby="contact-heading">
+            <h3 id="contact-heading">Request a demo</h3>
+            <form id="contactForm">
+              <label for="name">Name</label>
+              <input id="name" name="name" type="text" placeholder="Your name" required />
+
+              <label for="company">Company</label>
+              <input id="company" name="company" type="text" placeholder="Company" required />
+
+              <label for="email">Email</label>
+              <input id="email" name="email" type="email" placeholder="you@company.com" required />
+
+              <label for="message">Message</label>
+              <textarea id="message" name="message" rows="4" placeholder="Tell us about your needs"></textarea>
+
+              <button type="submit">Send request</button>
+            </form>
+
+            <div id="sent" style="display:none;margin-top:12px;padding:10px;border-radius:8px;background:linear-gradient(90deg,var(--accent),var(--accent-2));color:#04263a;font-weight:700">Thanks — we'll be in touch.</div>
+          </aside>
+        </section>
+      </main>
+
+      <footer>
+        © <span id="year"></span> Nexa Labs — Private Tech Company. All rights reserved.
+      </footer>
+    </div>
+
+    <script>
+      // Set year
+      document.getElementById('year').textContent = new Date().getFullYear();
+
+      // Tiny form behaviour: no network calls, just UI feedback
+      const form = document.getElementById('contactForm');
+      form.addEventListener('submit', (e) => {
+        e.preventDefault();
+        form.style.display = 'none';
+        document.getElementById('sent').style.display = 'block';
+      });
+    </script>
+  </body>
+</html>
